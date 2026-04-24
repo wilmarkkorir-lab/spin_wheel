@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer Shadow/Depth -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#212121" />
+            <size android:width="200dp" android:height="200dp" />
+        </shape>
+    </item>
+
+    <!-- Golden Frame -->
+    <item android:top="2dp" android:bottom="2dp" android:left="2dp" android:right="2dp">
+        <shape android:shape="oval">
+            <gradient
+                android:type="sweep"
+                android:startColor="#FFD700"
+                android:centerColor="#FFA000"
+                android:endColor="#FFD700" />
+            <stroke android:width="4dp" android:color="#B8860B" />
+        </shape>
+    </item>
+
+    <!-- Colorful Segments (Using many dividers to simulate) -->
+    <item android:top="8dp" android:bottom="8dp" android:left="8dp" android:right="8dp">
+        <shape android:shape="oval">
+            <solid android:color="#FF5252" />
+        </shape>
+    </item>
+
+    <!-- Segment Dividers -->
+    <item android:top="8dp" android:bottom="8dp" android:left="99dp" android:right="99dp">
+        <shape android:shape="rectangle"><solid android:color="#FFFFFF" /></shape>
+    </item>
+    <item android:left="8dp" android:right="8dp" android:top="99dp" android:bottom="99dp">
+        <shape android:shape="rectangle"><solid android:color="#FFFFFF" /></shape>
+    </item>
+
+    <!-- Segment Colors (Simulation with smaller shapes) -->
+    <item android:top="15dp" android:left="100dp" android:right="15dp" android:bottom="100dp">
+        <shape android:shape="oval"><solid android:color="#448AFF" /></shape>
+    </item>
+    <item android:top="100dp" android:left="100dp" android:right="15dp" android:bottom="15dp">
+        <shape android:shape="oval"><solid android:color="#69F0AE" /></shape>
+    </item>
+    <item android:top="100dp" android:left="15dp" android:right="100dp" android:bottom="15dp">
+        <shape android:shape="oval"><solid android:color="#E040FB" /></shape>
+    </item>
+
+    <!-- Inner Golden Ring -->
+    <item android:top="50dp" android:bottom="50dp" android:left="50dp" android:right="50dp">
+        <shape android:shape="oval">
+            <solid android:color="#FFD700" />
+            <stroke android:width="2dp" android:color="#FFFFFF" />
+        </shape>
+    </item>
+
+    <!-- Center Gem -->
+    <item android:top="80dp" android:bottom="80dp" android:left="80dp" android:right="80dp">
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="20dp"
+                android:startColor="#FFFFFF"
+                android:endColor="#D32F2F" />
+        </shape>
+    </item>
+
+    <!-- Decorative Lights (Bulbs) -->
+    <item android:top="4dp" android:left="96dp" android:right="96dp" android:bottom="188dp">
+        <shape android:shape="oval"><solid android:color="#FFFFFF" /></shape>
+    </item>
+    <item android:bottom="4dp" android:left="96dp" android:right="96dp" android:top="188dp">
+        <shape android:shape="oval"><solid android:color="#FFFFFF" /></shape>
+    </item>
+    <item android:left="4dp" android:top="96dp" android:bottom="96dp" android:right="188dp">
+        <shape android:shape="oval"><solid android:color="#FFFFFF" /></shape>
+    </item>
+    <item android:right="4dp" android:top="96dp" android:bottom="96dp" android:left="188dp">
+        <shape android:shape="oval"><solid android:color="#FFFFFF" /></shape>
+    </item>
+    <!-- Diagonals -->
+    <item android:top="30dp" android:left="30dp" android:right="162dp" android:bottom="162dp">
+        <shape android:shape="oval"><solid android:color="#FFFFFF" /></shape>
+    </item>
+    <item android:top="30dp" android:right="30dp" android:left="162dp" android:bottom="162dp">
+        <shape android:shape="oval"><solid android:color="#FFFFFF" /></shape>
+    </item>
+    <item android:bottom="30dp" android:left="30dp" android:right="162dp" android:top="162dp">
+        <shape android:shape="oval"><solid android:color="#FFFFFF" /></shape>
+    </item>
+    <item android:bottom="30dp" android:right="30dp" android:left="162dp" android:top="162dp">
+        <shape android:shape="oval"><solid android:color="#FFFFFF" /></shape>
+    </item>
+
+</layer-list>
